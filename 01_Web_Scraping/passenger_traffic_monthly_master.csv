@@ -1,0 +1,13 @@
+Airline,Year,Month,Month_Number,Traffic_Scope,Inbound_Passengers,Outbound_Passengers,Total_Passengers,Flights_Operated,Source_ID,Data_Type,Verification_Status,Calculated_Total,Total_Check,Airline_ID,Airline_Name
+Arik Air,2024,January,1,Domestic,37772,38987,76759,380,SRC009,Reported_Secondary_Source,Pending_Primary_Source,76759,True,AL003,Arik Air
+Arik Air,2024,February,2,Domestic,38217,39209,77426,419,SRC009,Reported_Secondary_Source,Pending_Primary_Source,77426,True,AL003,Arik Air
+Arik Air,2024,March,3,Domestic,37183,37642,74825,468,SRC009,Reported_Secondary_Source,Pending_Primary_Source,74825,True,AL003,Arik Air
+Arik Air,2024,April,4,Domestic,31326,31971,63297,340,SRC009,Reported_Secondary_Source,Pending_Primary_Source,63297,True,AL003,Arik Air
+Arik Air,2024,May,5,Domestic,39006,39765,78771,374,SRC009,Reported_Secondary_Source,Pending_Primary_Source,78771,True,AL003,Arik Air
+Arik Air,2024,June,6,Domestic,37710,38617,76327,350,SRC009,Reported_Secondary_Source,Pending_Primary_Source,76327,True,AL003,Arik Air
+Arik Air,2024,July,7,Domestic,156146,159044,315190,1403,SRC009,Reported_Secondary_Source,Pending_Primary_Source,315190,True,AL003,Arik Air
+Arik Air,2024,August,8,Domestic,153080,144259,297339,1320,SRC009,Reported_Secondary_Source,Pending_Primary_Source,297339,True,AL003,Arik Air
+Arik Air,2024,September,9,Domestic,143396,145096,288492,1352,SRC009,Reported_Secondary_Source,Pending_Primary_Source,288492,True,AL003,Arik Air
+Arik Air,2024,October,10,Domestic,129506,133330,262836,1266,SRC009,Reported_Secondary_Source,Pending_Primary_Source,262836,True,AL003,Arik Air
+Arik Air,2024,November,11,Domestic,252448,255578,508026,2442,SRC009,Reported_Secondary_Source,Pending_Primary_Source,508026,True,AL003,Arik Air
+Arik Air,2024,December,12,Domestic,56568,63322,119890,585,SRC009,Reported_Secondary_Source,Pending_Primary_Source,119890,True,AL003,Arik Air

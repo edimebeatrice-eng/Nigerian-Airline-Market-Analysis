@@ -1,0 +1,22 @@
+Airport,Passenger_Movements,Verification_Status,Year,Traffic_Scope,Source_ID,Source_URL,Airport_ID
+Lagos,4134211.0,Reported,2024,Domestic,SRC010,https://thetravelport.org.ng/domestic-traffic-dips-to-12-54m-as-nigeria-records-over-4m-intl-passenger-movement-in-2024/,APT012
+Abuja,4372091.0,Reported,2024,Domestic,SRC010,https://thetravelport.org.ng/domestic-traffic-dips-to-12-54m-as-nigeria-records-over-4m-intl-passenger-movement-in-2024/,APT001
+Port Harcourt,1026060.0,Reported,2024,Domestic,SRC010,https://thetravelport.org.ng/domestic-traffic-dips-to-12-54m-as-nigeria-records-over-4m-intl-passenger-movement-in-2024/,APT016
+Kano,514460.0,Reported,2024,Domestic,SRC010,https://thetravelport.org.ng/domestic-traffic-dips-to-12-54m-as-nigeria-records-over-4m-intl-passenger-movement-in-2024/,APT010
+Enugu,493510.0,Reported,2024,Domestic,SRC010,https://thetravelport.org.ng/domestic-traffic-dips-to-12-54m-as-nigeria-records-over-4m-intl-passenger-movement-in-2024/,APT007
+Kaduna,57156.0,Reported,2024,Domestic,SRC010,https://thetravelport.org.ng/domestic-traffic-dips-to-12-54m-as-nigeria-records-over-4m-intl-passenger-movement-in-2024/,APT021
+Calabar,130982.0,Reported,2024,Domestic,SRC010,https://thetravelport.org.ng/domestic-traffic-dips-to-12-54m-as-nigeria-records-over-4m-intl-passenger-movement-in-2024/,APT006
+Sokoto,144047.0,Reported - Requires Primary Verification,2024,Domestic,SRC010,https://thetravelport.org.ng/domestic-traffic-dips-to-12-54m-as-nigeria-records-over-4m-intl-passenger-movement-in-2024/,APT017
+Benin,353350.0,Reported,2024,Domestic,SRC010,https://thetravelport.org.ng/domestic-traffic-dips-to-12-54m-as-nigeria-records-over-4m-intl-passenger-movement-in-2024/,APT005
+Maiduguri,180149.0,Reported,2024,Domestic,SRC010,https://thetravelport.org.ng/domestic-traffic-dips-to-12-54m-as-nigeria-records-over-4m-intl-passenger-movement-in-2024/,APT013
+Jos,39496.0,Reported,2024,Domestic,SRC010,https://thetravelport.org.ng/domestic-traffic-dips-to-12-54m-as-nigeria-records-over-4m-intl-passenger-movement-in-2024/,APT009
+Owerri,414290.0,Reported,2024,Domestic,SRC010,https://thetravelport.org.ng/domestic-traffic-dips-to-12-54m-as-nigeria-records-over-4m-intl-passenger-movement-in-2024/,APT015
+Yola,161847.0,Reported,2024,Domestic,SRC010,https://thetravelport.org.ng/domestic-traffic-dips-to-12-54m-as-nigeria-records-over-4m-intl-passenger-movement-in-2024/,APT020
+Ilorin,143562.0,Reported,2024,Domestic,SRC010,https://thetravelport.org.ng/domestic-traffic-dips-to-12-54m-as-nigeria-records-over-4m-intl-passenger-movement-in-2024/,APT008
+Ibadan,97439.0,Reported,2024,Domestic,SRC010,https://thetravelport.org.ng/domestic-traffic-dips-to-12-54m-as-nigeria-records-over-4m-intl-passenger-movement-in-2024/,APT022
+Minna,3013.0,Reported,2024,Domestic,SRC010,https://thetravelport.org.ng/domestic-traffic-dips-to-12-54m-as-nigeria-records-over-4m-intl-passenger-movement-in-2024/,APT014
+Akure,85017.0,Reported,2024,Domestic,SRC010,https://thetravelport.org.ng/domestic-traffic-dips-to-12-54m-as-nigeria-records-over-4m-intl-passenger-movement-in-2024/,APT002
+Katsina,44830.0,Reported,2024,Domestic,SRC010,https://thetravelport.org.ng/domestic-traffic-dips-to-12-54m-as-nigeria-records-over-4m-intl-passenger-movement-in-2024/,APT011
+Bauchi,21897.0,Reported,2024,Domestic,SRC010,https://thetravelport.org.ng/domestic-traffic-dips-to-12-54m-as-nigeria-records-over-4m-intl-passenger-movement-in-2024/,APT004
+Makurdi,8182.0,Reported,2024,Domestic,SRC010,https://thetravelport.org.ng/domestic-traffic-dips-to-12-54m-as-nigeria-records-over-4m-intl-passenger-movement-in-2024/,APT023
+Gombe,32778.0,Reported,2024,Domestic,SRC010,https://thetravelport.org.ng/domestic-traffic-dips-to-12-54m-as-nigeria-records-over-4m-intl-passenger-movement-in-2024/,APT024

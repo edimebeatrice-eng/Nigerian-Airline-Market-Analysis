@@ -1,0 +1,9 @@
+Airline,Year,Inbound_Passengers,Outbound_Passengers,Total_Passengers,Traffic_Scope,Data_Type,Verification_Status,Source_ID,Standardized_Airline,Airline_ID
+Air Peace,2024,1544492.0,1569548.0,3114040,Domestic,Secondary_Published_Report,Pending_Primary_Source,SRC005,Air Peace,AL002
+Arik Air,2024,1112358.0,1126818.0,2239176,Domestic,Secondary_Published_Report,Pending_Primary_Source,SRC005,Arik Air,AL003
+Ibom Air,2024,,,1323974,Domestic,Secondary_Published_Report,Pending_Primary_Source,SRC005,Ibom Air,AL006
+Aero Contractors,2024,,,964900,Domestic,Secondary_Published_Report,Pending_Primary_Source,SRC005,Aero Contractors,AL016
+Max Air,2024,,,915918,Domestic,Secondary_Published_Report,Pending_Primary_Source,SRC005,Max Air,AL015
+Green Africa,2024,,,389399,Domestic,Secondary_Published_Report,Pending_Primary_Source,SRC005,Green Africa,AL005
+Dana Air,2024,,,299040,Domestic,Secondary_Published_Report,Pending_Primary_Source,SRC005,Dana Air,AL014
+Azman Air,2024,,,26112,Domestic,Secondary_Published_Report,Pending_Primary_Source,SRC007,Azman Air,AL013
